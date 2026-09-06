@@ -9,7 +9,7 @@
     </parent>
     <groupId>com.saint.common</groupId>
     <artifactId>common-web</artifactId>
-    <packaging>jar</packaging>
+    <packaging>pom</packaging>
     <name>web</name>
     <description>web</description>
     <url/>
