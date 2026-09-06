@@ -29,7 +29,7 @@
     </scm>
     <properties>
         <java.version>21</java.version>
-        <revision>0.0.4-SNAPSHOT</revision>
+        <revision>0.0.5-SNAPSHOT</revision>
         <model-mapper.version>3.2.6</model-mapper.version>
     </properties>
 
