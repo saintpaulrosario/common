@@ -7,7 +7,7 @@
         <artifactId>common</artifactId>
         <version>${revision}</version>
     </parent>
-    <groupId>com.saint.common.web</groupId>
+    <groupId>com.saint.common</groupId>
     <artifactId>web</artifactId>
     <packaging>pom</packaging>
     <name>web</name>
@@ -66,11 +66,4 @@
         </dependency>
     </dependencies>
 
-    <distributionManagement>
-        <repository>
-            <id>github</id>
-            <name>GitHub Packages</name>
-            <url>https://maven.pkg.github.com/saintpaulrosario/common</url>
-        </repository>
-    </distributionManagement>
 </project>
