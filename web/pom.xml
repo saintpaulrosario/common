@@ -65,4 +65,13 @@
             <scope>test</scope>
         </dependency>
     </dependencies>
+
+
+    <distributionManagement>
+        <repository>
+            <id>saint-common-web</id>
+            <name>GitHub Packages - common-web</name>
+            <url>https://maven.pkg.github.com/saintpaulrosario/common-web</url>
+        </repository>
+    </distributionManagement>
 </project>
