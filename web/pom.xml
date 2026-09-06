@@ -69,8 +69,8 @@
 
     <distributionManagement>
         <repository>
-            <id>saint-common-web</id>
-            <name>GitHub Packages - common-web</name>
+            <id>github</id>
+            <name>GitHub Packages</name>
             <url>https://maven.pkg.github.com/saintpaulrosario/common-web</url>
         </repository>
     </distributionManagement>
