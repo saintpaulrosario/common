@@ -1,4 +1,4 @@
-package com.saint.common.core.response;
+package com.saint.common.web.response;
 
 import lombok.Builder;
 import lombok.Getter;
