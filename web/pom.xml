@@ -8,7 +8,7 @@
         <version>${revision}</version>
     </parent>
     <groupId>com.saint.common</groupId>
-    <artifactId>common-web</artifactId>
+    <artifactId>web</artifactId>
     <packaging>jar</packaging>
     <name>web</name>
     <description>web</description>
